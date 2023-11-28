@@ -8,7 +8,7 @@ In het project van de opdrachtgever waarin ik werk in een bestaande huisstijl vo
 --tertiaryColor: #d4e9db;
 --grey: #dfe4e5;
 --black: #000000
---white: #ffffff;
+ --white: #ffffff;
 }`
 
 
