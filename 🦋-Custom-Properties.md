@@ -11,6 +11,14 @@ In het project van de opdrachtgever waarin ik werk in een bestaande huisstijl vo
  --white: #ffffff;
 }`
 
+Ook is er in de huisstijl vastgelegd om in verband met toegankelijkheid een media query vast te leggen met `prefers-contrast: more`, zodat er indien nodig een duidelijker contrast ontstaat.
+
+`@media (prefers-contrast: more) {
+  :root {
+    --green: #135c29;
+  }
+}`
+
 
 # 🔠 Font
 
