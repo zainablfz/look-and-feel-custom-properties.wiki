@@ -21,11 +21,3 @@ Hieronder is een voorbeeldcode hoe ik in mijn huidige project de CSS heb gestruc
   font-weight: bold;
 }
 ```
-
-# Nesting
-
-
-Uitleg
-
-
-Code
